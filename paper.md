@@ -76,12 +76,15 @@ decrease a concave trading function $\varphi_i$ of the reserves $R_i$
 [[2]](#ref-2):
 
 $$
-T_i(s) = \big\{ (\Delta, \Lambda) : \varphi_i\big(R_i(s) + \gamma_i \Delta - \Lambda\big) \ge \varphi_i\big(R_i(s)\big) \big\},
+T_i(s) = \big\{ (\Delta, \Lambda) \in \mathbb{R}^n_+ \times \mathbb{R}^n_+ :\;
+R_i(s) + \gamma_i \Delta - \Lambda \ge 0, \;\;
+\varphi_i\big(R_i(s) + \gamma_i \Delta - \Lambda\big) \ge \varphi_i\big(R_i(s)\big) \big\},
 $$
 
-where $1 - \gamma_i$ is the pool fee. For example, a constant-product pool with
-reserves $(x, y)$ and fee $f$ has $\varphi(x, y) = xy$, and selling it $\Delta$
-of the first token yields
+where $1 - \gamma_i$ is the pool fee and the first condition keeps the reserves
+nonnegative. For example, a constant-product pool with reserves $(x, y)$ and fee
+$f$ has $\varphi(x, y) = \sqrt{xy}$, and selling it $\Delta$ of the first token
+yields
 
 $$
 \Lambda(\Delta) = \frac{y\,(1-f)\,\Delta}{x + (1-f)\,\Delta},
